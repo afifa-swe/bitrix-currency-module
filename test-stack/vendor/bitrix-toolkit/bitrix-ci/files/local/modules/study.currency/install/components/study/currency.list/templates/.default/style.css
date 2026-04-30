@@ -1,0 +1,63 @@
+.study-currency-list {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    margin: 1rem 0;
+}
+
+.study-currency-list__empty {
+    color: #888;
+    font-style: italic;
+}
+
+.study-currency-list__table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1rem;
+}
+
+.study-currency-list__table th,
+.study-currency-list__table td {
+    border: 1px solid #ddd;
+    padding: 0.5rem 0.75rem;
+    text-align: left;
+}
+
+.study-currency-list__table th {
+    background: #f5f5f5;
+    font-weight: 600;
+}
+
+.study-currency-list__table tbody tr:nth-child(even) {
+    background: #fafafa;
+}
+
+.study-currency-list__nav {
+    display: flex;
+    gap: 0.25rem;
+    flex-wrap: wrap;
+}
+
+.study-currency-list__nav-link {
+    display: inline-block;
+    padding: 0.25rem 0.6rem;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    text-decoration: none;
+    color: #333;
+}
+
+.study-currency-list__nav-link:hover {
+    background: #eee;
+}
+
+.study-currency-list__nav-link--active {
+    background: #0a7;
+    color: #fff;
+    border-color: #0a7;
+    cursor: default;
+}
+
+.study-currency-list__nav-summary {
+    color: #888;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}

@@ -1,0 +1,7 @@
+<?php
+
+$MESS['STUDY_CURRENCY_LIST_MODULE_NOT_INSTALLED'] = 'Модуль study.currency не установлен.';
+$MESS['STUDY_CURRENCY_FIELD_ID'] = 'ID';
+$MESS['STUDY_CURRENCY_FIELD_CODE'] = 'Код валюты';
+$MESS['STUDY_CURRENCY_FIELD_DATE'] = 'Дата';
+$MESS['STUDY_CURRENCY_FIELD_COURSE'] = 'Курс';

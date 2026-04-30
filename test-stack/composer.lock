@@ -1,0 +1,70 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "8ddac79bf326f6deadcfd60ca62ab238",
+    "packages": [],
+    "packages-dev": [
+        {
+            "name": "bitrix-toolkit/bitrix-ci",
+            "version": "v22.600",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/bitrix-toolkit/bitrix-ci.git",
+                "reference": "9394d92a75accabd6c16928779bfabf65943939b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/bitrix-toolkit/bitrix-ci/zipball/9394d92a75accabd6c16928779bfabf65943939b",
+                "reference": "9394d92a75accabd6c16928779bfabf65943939b",
+                "shasum": ""
+            },
+            "require": {
+                "ext-mysqli": "*",
+                "php": "^7.4||^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "*"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "BitrixToolkit\\BitrixCi\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Unlicense"
+            ],
+            "authors": [
+                {
+                    "name": "Vitalik Shirokov",
+                    "email": "vitalik.shirokov@gmail.com"
+                },
+                {
+                    "name": "Anton Filatov",
+                    "email": "positron48@gmail.com"
+                }
+            ],
+            "description": "Minimal build of Bitrix for CI",
+            "support": {
+                "source": "https://github.com/bitrix-toolkit/bitrix-ci/tree/v22.600"
+            },
+            "abandoned": true,
+            "time": "2024-10-01T09:13:10+00:00"
+        }
+    ],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "platform-overrides": {
+        "php": "8.1.0"
+    },
+    "plugin-api-version": "2.9.0"
+}

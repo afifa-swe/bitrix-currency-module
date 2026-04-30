@@ -1,0 +1,33 @@
+{
+  "name": "bitrix-toolkit/bitrix-ci",
+  "description": "Minimal build of Bitrix for CI",
+  "type": "library",
+  "license": "Unlicense",
+  "authors": [
+    {
+      "name": "Vitalik Shirokov",
+      "email": "vitalik.shirokov@gmail.com"
+    },
+    {
+      "name": "Anton Filatov",
+      "email": "positron48@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "BitrixToolkit\\BitrixCi\\": "src/"
+    }
+  },
+  "require": {
+    "php": "^7.4||^8.0",
+    "ext-mysqli": "*"
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "BitrixToolkit\\BitrixCi\\Test\\": "tests/"
+    }
+  },
+  "require-dev": {
+    "phpunit/phpunit": "*"
+  }
+}

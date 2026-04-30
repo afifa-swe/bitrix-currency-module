@@ -1,0 +1,59 @@
+{
+    "packages": [
+        {
+            "name": "bitrix-toolkit/bitrix-ci",
+            "version": "v22.600",
+            "version_normalized": "22.600.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/bitrix-toolkit/bitrix-ci.git",
+                "reference": "9394d92a75accabd6c16928779bfabf65943939b"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/bitrix-toolkit/bitrix-ci/zipball/9394d92a75accabd6c16928779bfabf65943939b",
+                "reference": "9394d92a75accabd6c16928779bfabf65943939b",
+                "shasum": ""
+            },
+            "require": {
+                "ext-mysqli": "*",
+                "php": "^7.4||^8.0"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "*"
+            },
+            "time": "2024-10-01T09:13:10+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "BitrixToolkit\\BitrixCi\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "Unlicense"
+            ],
+            "authors": [
+                {
+                    "name": "Vitalik Shirokov",
+                    "email": "vitalik.shirokov@gmail.com"
+                },
+                {
+                    "name": "Anton Filatov",
+                    "email": "positron48@gmail.com"
+                }
+            ],
+            "description": "Minimal build of Bitrix for CI",
+            "support": {
+                "source": "https://github.com/bitrix-toolkit/bitrix-ci/tree/v22.600"
+            },
+            "abandoned": true,
+            "install-path": "../bitrix-toolkit/bitrix-ci"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": [
+        "bitrix-toolkit/bitrix-ci"
+    ]
+}

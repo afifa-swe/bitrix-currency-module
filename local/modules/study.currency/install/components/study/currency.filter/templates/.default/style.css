@@ -1,0 +1,60 @@
+.study-currency-filter {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.75rem 1rem;
+    align-items: end;
+    padding: 1rem;
+    background: #fafafa;
+    border: 1px solid #e3e3e3;
+    border-radius: 4px;
+    margin: 1rem 0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.study-currency-filter__row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.study-currency-filter__row label {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.study-currency-filter__row input {
+    padding: 0.4rem 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font: inherit;
+}
+
+.study-currency-filter__row--actions {
+    flex-direction: row;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.study-currency-filter__submit {
+    padding: 0.5rem 1rem;
+    background: #0a7;
+    color: #fff;
+    border: 0;
+    border-radius: 3px;
+    cursor: pointer;
+    font: inherit;
+}
+
+.study-currency-filter__submit:hover {
+    background: #086;
+}
+
+.study-currency-filter__reset {
+    color: #888;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.study-currency-filter__reset:hover {
+    color: #333;
+}
